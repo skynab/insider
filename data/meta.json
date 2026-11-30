@@ -1,14 +1,14 @@
 {
-  "built_at": "2026-11-28T16:56:16.901609Z",
+  "built_at": "2026-11-30T23:51:56.267846Z",
   "start": "2024-01-01",
   "min_depth_pct": 2.0,
   "event_count": {
-    "spx": 125,
+    "spx": 127,
     "ndx": 226,
     "dji": 105
   },
-  "post_count": 17619,
-  "last_session": "2026-11-25",
+  "post_count": 17627,
+  "last_session": "2026-11-27",
   "sources": {
     "prices": {
       "spx": "FRED SP500",
